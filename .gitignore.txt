@@ -1,0 +1,14 @@
+# Node / Build / Cache klasörleri
+node_modules/
+.cache/
+.cursor/
+.gradle/
+tooling/gradle/
+**/pkg/
+**/versions.json
+
+# IDE / Editor klasörleri
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
